@@ -1,0 +1,13 @@
+/* Optional small tweaks */
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.card {
+  border: none;
+  border-radius: 1rem;
+}
+
+.table thead th {
+  white-space: nowrap;
+}
